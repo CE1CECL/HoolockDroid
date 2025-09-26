@@ -200,7 +200,7 @@ clean: $(if $(TEST_GEN_MODS_DIR),clean_mods_dir)
 CFLAGS += -D_GNU_SOURCE=
 
 # Enables to extend CFLAGS and LDFLAGS from command line, e.g.
-# make USERCFLAGS=-Werror USERLDFLAGS=-static
+# make USERCFLAGS= USERLDFLAGS=-static
 CFLAGS += $(USERCFLAGS)
 LDFLAGS += $(USERLDFLAGS)
 

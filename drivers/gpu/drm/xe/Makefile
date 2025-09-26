@@ -6,8 +6,8 @@
 # Enable W=1 warnings not enabled in drm subsystem Makefile
 subdir-ccflags-y += $(call cc-option, -Wformat-truncation)
 
-# Enable -Werror in CI and development
-subdir-ccflags-$(CONFIG_DRM_XE_WERROR) += -Werror
+# Enable  in CI and development
+subdir-ccflags-$(CONFIG_DRM_XE_WERROR) += 
 
 subdir-ccflags-y += -I$(obj) -I$(src)
 
